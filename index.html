@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manchester Beauty • Luxury Nails & Aesthetics</title>
+    <meta name="description" content="Manchester Beauty – Elegant beauty salon in M19. Signature manicures, nail art, facials & luxury treatments.">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Inter:wght@300;400;500&amp;display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .hero-bg {
+            background: linear-gradient(180deg, #f8d7e0 0%, #f0c6d8 100%);
+        }
+        
+        .blush-pink { color: #e8b4c8; }
+        .gold { color: #d4a843; }
+    </style>
+</head>
+<body class="bg-[#f8d7e0] text-[#3d2c2c]">
+
+    <!-- NAV -->
+    <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md z-50 border-b border-[#e8b4c8]/30">
+        <div class="max-w-screen-2xl mx-auto px-8 py-6 flex justify-between items-center">
+            <div class="text-3xl font-medium tracking-tight">Manchester <span class="blush-pink">Beauty</span></div>
+            <div class="hidden md:flex gap-10 text-sm font-medium">
+                <a href="#services" class="hover:text-[#e8b4c8]">Services</a>
+                <a href="#gallery" class="hover:text-[#e8b4c8]">Gallery</a>
+                <a href="#about" class="hover:text-[#e8b4c8]">About</a>
+                <a href="#book" class="hover:text-[#e8b4c8]">Book Now</a>
+            </div>
+            <a href="#book" class="bg-[#e8b4c8] text-white px-8 py-3 rounded-full font-semibold text-sm tracking-widest hover:bg-[#d4a843]">BOOK APPOINTMENT</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-bg min-h-screen flex items-center pt-20">
+        <div class="max-w-screen-2xl mx-auto px-8 lg:px-16 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8">
+                <div class="inline-flex px-6 py-3 bg-white rounded-full text-sm font-medium border border-[#e8b4c8]/40">
+                    21 SADDLEWOOD AVE • MANCHESTER M19 1QW
+                </div>
+                <h1 class="text-7xl lg:text-8xl font-medium leading-none tracking-tighter">
+                    Timeless beauty,<br>
+                    <span class="blush-pink">modern elegance.</span>
+                </h1>
+                <p class="text-2xl max-w-lg text-[#5c3c3c]">
+                    Signature manicures, luxury nail art &amp; refined beauty treatments in the heart of Manchester.
+                </p>
+                <a href="#book" class="inline-block bg-[#e8b4c8] hover:bg-[#d4a843] text-white px-12 py-6 rounded-3xl text-xl font-medium">
+                    Book Your Experience
+                </a>
+            </div>
+
+            <!-- Hero visual -->
+            <div class="relative">
+                <div class="aspect-square rounded-3xl overflow-hidden shadow-2xl bg-gradient-to-br from-[#f8d7e0] to-[#e8b4c8]">
+                    <img src="https://picsum.photos/id/1011/1200/1200" alt="Manchester Beauty" class="w-full h-full object-cover">
+                </div>
+                <div class="absolute -bottom-8 -left-8 bg-white rounded-3xl p-8 shadow-xl max-w-xs">
+                    <p class="italic text-lg">"She made me feel like the most beautiful version of myself."</p>
+                    <p class="mt-6 text-sm font-medium">— Recent Client</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="max-w-screen-2xl mx-auto px-8 lg:px-16 py-24 bg-white">
+        <div class="text-center mb-16">
+            <h2 class="text-5xl font-medium">Signature Services</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-[#f8d7e0] p-10 rounded-3xl">
+                <h3 class="text-2xl font-medium mb-4">Luxury Manicures &amp; Nail Art</h3>
+                <p class="text-[#5c3c3c]">From classic elegance to bold statement designs — always flawless and long-lasting.</p>
+            </div>
+            <div class="bg-[#f8d7e0] p-10 rounded-3xl">
+                <h3 class="text-2xl font-medium mb-4">Gel &amp; Acrylic Enhancements</h3>
+                <p class="text-[#5c3c3c]">Natural-looking extensions and strengthening treatments for beautiful, healthy nails.</p>
+            </div>
+            <div class="bg-[#f8d7e0] p-10 rounded-3xl">
+                <h3 class="text-2xl font-medium mb-4">Facials &amp; Skin Therapies</h3>
+                <p class="text-[#5c3c3c]">Glow-inducing facials and advanced skincare tailored to your skin’s needs.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="max-w-screen-2xl mx-auto px-8 lg:px-16 py-24">
+        <h2 class="text-5xl font-medium text-center mb-12">Our Work</h2>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+            <div class="aspect-video rounded-3xl overflow-hidden shadow-inner"><img src="https://picsum.photos/id/1011/800/600" class="w-full h-full object-cover" alt=""></div>
+            <div class="aspect-video rounded-3xl overflow-hidden shadow-inner"><img src="https://picsum.photos/id/201/800/600" class="w-full h-full object-cover" alt=""></div>
+            <div class="aspect-video rounded-3xl overflow-hidden shadow-inner"><img src="https://picsum.photos/id/237/800/600" class="w-full h-full object-cover" alt=""></div>
+        </div>
+    </section>
+
+    <!-- BOOKING CTA -->
+    <section id="book" class="bg-[#3d2c2c] text-white py-28 text-center">
+        <h2 class="text-5xl font-medium mb-6">Book Your Beauty Moment</h2>
+        <p class="max-w-md mx-auto text-lg opacity-80 mb-12">Open until 8pm • Professional, warm &amp; luxurious service in Manchester</p>
+        <a href="#" class="inline-block bg-[#e8b4c8] text-[#3d2c2c] px-16 py-7 rounded-3xl text-2xl font-medium">Reserve Your Appointment</a>
+        <p class="mt-10 text-sm opacity-70">21 Saddlewood Ave, Manchester M19 1QW</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#3d2c2c] text-white/80 py-16 text-center">
+        <p class="text-3xl font-medium mb-4">Manchester <span class="blush-pink">Beauty</span></p>
+        <p>21 Saddlewood Ave • Manchester M19 1QW</p>
+        <p class="mt-8 text-sm">© Manchester Beauty 2026 • Designed with elegance</p>
+    </footer>
+
+</body>
+              </html>
